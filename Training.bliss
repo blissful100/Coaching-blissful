@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blissful Unlearnings | Coaching & Wellness</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fafafa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #e8c3d9, #f7e7ef);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            max-width: 600px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #d18bbf;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            background: #b76aa3;
+        }
+
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Blissful Unlearnings</h1>
+    <p>A coaching & wellness company helping you unlearn limitations, reconnect with self, and create a life of clarity, confidence, and inner peace.</p>
+</header>
+
+<section>
+    <h2>Digital Products</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Self-Concept Reset Guide</h3>
+            <p>A digital workbook to help you rewire limiting beliefs and elevate how you see yourself.</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="card">
+            <h3>Emotional Wellness Toolkit</h3>
+            <p>Practical tools for emotional intelligence, self-regulation, and inner balance.</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>About Us</h2>
+    <p>
+        Blissful Unlearnings is a coaching and wellness brand focused on personal transformation,
+        emotional intelligence, and conscious living. We believe growth begins when you unlearn
+        what no longer serves you and return to your authentic self.
+    </p>
+</section>
+
+<section>
+    <h2>Events</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Current Event</h3>
+            <p><strong>Unlearning Limiting Beliefs Workshop</strong><br>
+            Live virtual session focused on mindset renewal and emotional freedom.</p>
+        </div>
+
+        <div class="card">
+            <h3>Upcoming Event</h3>
+            <p><strong>Inner Confidence Reset</strong><br>
+            A guided experience designed to help you reconnect with your power and voice.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <div class="card">
+        <p>Email: <strong>hello@blissfulunlearnings.com</strong></p>
+        <p>Instagram: <strong>@blissfulunlearnings</strong></p>
+        <p>We’d love to hear from you.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Blissful Unlearnings. All rights reserved.
+</footer>
+
+</body>
+</html>
